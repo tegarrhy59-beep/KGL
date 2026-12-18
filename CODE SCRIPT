@@ -1,5 +1,3 @@
-# KGL
-DESCRIP
 # RETROLENS - efek gestur tangan (Google Colab)
 # Jalankan sel ini, lalu klik "Mulai Kamera" dan pilih Allow.
 from IPython.display import HTML, display
